@@ -1,3 +1,10 @@
+
+***
+DEPRECATED/ARCHIVE: page superceded by RELEASING.md in the repo itself
+***
+
+
+
 Step to release:
 * update the code:
   * ```$VERSION```
